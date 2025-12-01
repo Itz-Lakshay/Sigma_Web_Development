@@ -1,0 +1,59 @@
+<!-- Make a multicolor navbar whose color theme can be instantly changed by the css variables. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Color Nav-Bar</title>
+    <style>
+        :root{
+            --main-color: pink;
+            --font-stack: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --li-bgcolor:lightgreen;
+            --li-color:purple;
+            --div-bgcolor:purple;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+        body{
+            background-color: var(--main-color,black);
+            font-family: var(--font-stack);
+        }
+
+        div{
+            border: 2px solid black;
+            margin: 10px;
+            padding: 10px;
+            background-color: var(--div-bgcolor);
+            border-radius: 5px;
+        }
+        div nav ul li{
+            display: inline-block;
+            border: 2px solid black;
+            margin: 5px;
+            padding: 5px;
+            background-color: var(--li-bgcolor);
+            color: var(--li-color);
+            border-radius: 3px;
+
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Resume</li>
+                <li>Projects</li>
+                <li>Blog</li>
+                <li>About</li>
+                <li>Content</li>
+            </ul>
+        </nav>
+    </div>
+</body>
+</html>

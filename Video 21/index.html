@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity</title>
+    <style>
+        /* The specificity of element selector is 1 */
+        h1{
+            color: aqua;
+        }
+
+        /* The specificity of class selector is 10 */
+        .cpurple{
+            color: purple;
+        }
+        
+        /* The specificity of class selector is 10 */
+        .cred{
+            color: red;
+        }
+        
+        /* The specificity of class selector is 10 */
+        .yellow{
+            color: yellow;
+        }
+        
+        /* The specificity of attribute selector is 10(without important) and 10+10k(10k for imp) */
+        [data-x=a]{
+            color: aqua /*!important*/;
+
+        }
+
+        /* The specificity of this selector is 1+10=11 */
+        h1.yellow{
+            color:chartreuse ;
+        }
+
+        /* The specificity of id selector is 100 and specificity of inline styles is 1000 * and specificity of !important is 10000/
+
+        /* Quick Quiz->
+        Specificity Of 
+        a.harryclass.rohan-class[href]:hover{
+            color: blueviolet;
+        }
+        The specificity of above selector is 1(a-element) + 10(hc- class) +  10(rc-class) + 10(href- attribute) + 10(hover- pseudo class) = 41 */
+    </style>
+</head>
+<body>
+    <h1 class="yellow cred cpurple" data-x="a">CSS Specificity</h1> 
+</body>
+</html>

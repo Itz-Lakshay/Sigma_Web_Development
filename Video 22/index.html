@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 20px;
+        }
+
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            height: 10vh;
+            /* width: 1532px; */
+            width: 80vw;
+            margin: auto;
+            background-color: aquamarine;
+        }
+
+        .container {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 1536px; */
+            width: 80vw;
+            min-height: 80vh;
+            margin: 23px auto;
+            /* height: 80vh; */
+            /* font-size: 18px; */
+            background-color: aquamarine;
+        }
+
+        .container > div{
+            font-size: 2em; 
+            width: 50%;
+            border: 2px solid red
+        }
+
+        .container > div > div{
+            border: 2px solid black;
+            width: 50%;
+        }
+
+        .mycont {
+            margin: auto;
+            color: rgb(0, 0, 0);
+            border: 2px solid purple;
+            font-size: 22px;
+            width: 100vmax;
+            box-sizing: border-box;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        This is a box
+    </div>
+
+    <div class="container">
+        <!-- Here we are using div to understand % that is last topic so use p first -->
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus molestiae ad eligendi consequuntur
+            quaerat? Ad earum adipisci, culpa officiis natus in non consequuntur quas veritatis similique ducimus illum
+            aliquam nihil optio numquam harum quibusdam! Nobis laborum voluptatibus ut amet similique quam iure modi
+            minus odio itaque impedit quibusdam minima, exercitationem mollitia ex? Porro dignissimos ratione
+
+            <div>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam natus eum accusamus nostrum pariatur debitis rem ratione optio explicabo libero.
+            </div>
+        <div>
+    </div>
+
+    <div class="mycont">
+        I am another container
+    </div>
+</body>
+
+</html>
