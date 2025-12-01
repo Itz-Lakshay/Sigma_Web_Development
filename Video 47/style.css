@@ -1,0 +1,128 @@
+        .logo img {
+            height: 40px;
+            width: 100px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .right ul {
+            display: flex;
+            gap: 34px;
+        }
+
+        ul li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        li img {
+            height: 20px;
+            width: 20px;
+        }
+
+        .right ul li span {
+            padding: 0 9px;
+        }
+
+        .first {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 13px;
+            margin: 50px;
+            font-family: sans-serif;
+        }
+
+        .first span {
+            font-size: 40px;
+        }
+
+        section span img {
+            width: 43px;
+        }
+
+        .first p {
+            font-size: 23px;
+            width: 63vw;
+            text-align: center;
+        }
+
+
+        .btn {
+            background-color: #00b6d1;
+            color: white;
+            padding: 14px 16px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 700;
+            margin: 12px 0;
+            cursor: pointer;
+        }
+
+        .btn a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .green {
+            background-color: #5cb85c;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .second {
+            max-width: 75vw;
+            margin: auto;
+        }
+
+        .item {
+            background-color: #f9f9f9;
+            padding: 23px;
+            border-radius: 12px;
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+
+        .item-lang{
+            font-weight: 700;
+            text-align: center;
+            padding-bottom: 36px;
+            margin-top: 0px;
+        }
+
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+        }
+
+        .download :nth-child(2){
+            font-size: 23px;
+        }
+
+        .download img{
+            padding: 0px 12px;
+        }
+
+        .download{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: sans-serif;
+        }
+
+        @media screen and (max-width: 1145px) {
+            .grid{
+                grid-template-columns: 1fr;
+            }
+        }
