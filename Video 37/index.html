@@ -1,0 +1,135 @@
+<!-- Excercise-5 Creating a layout -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: rgb(206, 28, 28);
+        }
+
+        ul{
+            border: 1px solid rgb(0, 0, 0);
+            background-color: pink;
+            text-align: center;
+            position: fixed;
+            top: 0px;
+            width: 100vw;
+            height: 5vh;
+        }
+        ul li{
+            list-style: none;
+            display: inline;
+            padding: 90px;
+
+        }
+
+        ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: large;
+            font-weight: bolder;
+        }
+
+        .boxes{
+            height: 90vh;
+            width: 90vw;
+            border: 2px solid black;
+            margin: 5vw;;
+            background-color: green;
+        }
+
+        .box1{
+            height: 85vh;
+            width: 40vw;
+            margin: 15px 30px;
+            border: 2px solid black;
+            display: inline-block;
+            background-color: pink;
+        }
+
+        .box2{
+            height: 85vh;
+            width: 40vw;
+            margin: 15px;
+            border: 2px solid black; 
+            display: inline-block;
+            background-color: blue;
+        }
+
+        .rect{
+            width: 80vw;
+            height: 25vh;
+            border-radius: 30px;
+            background-color: black;
+            margin: 10vh 10vw;
+        }
+
+        .rect p{
+            color: white;
+            text-align: center;
+            font-size: 50px;
+        }
+
+        div{
+            text-align: left;
+        }
+
+        div img{
+            height: 100px;
+            position: sticky;
+            bottom: 10px;
+            left: 10px;
+            display: inline-block ;
+
+        }
+
+        .footer{
+            height: 10vh;
+            width: 99vw;
+            background-color: white;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="\">Home</a></li>
+                <li><a href="\">Projects</a></li>
+                <li><a href="\">Blog</a></li>
+                <li><a href="\">About</a></li>
+                <li><a href="\">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="boxes">
+            <div class="box1">hi</div>
+            <div class="box2">hekki</div>
+        </div>
+
+        <div class="rect"><p>
+            Welcome To The Sigma Web Development Express
+            </p>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer"></div>
+        <div class="logo">
+            <img src="logo.png" alt="">
+        </div>
+    </footer>
+</body>
+</html>
