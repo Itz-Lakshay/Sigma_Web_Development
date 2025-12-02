@@ -1,0 +1,75 @@
+<!-- // Create a business name generator by combining list of adjectives and shop name and another word
+
+// Adjectives:
+// Crazy
+// Amazing
+// Fire
+
+// Shop Name:
+// Engine
+// Foods
+// Garments
+
+// Another Word:
+// Bros
+// Limited
+// Hub (we cannot use arrays)-->  
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 0 to 0.33 , 0.33 to 0.66 , 0.66 to 1 -->
+    <script>
+        let first,second,third;
+        let rand = Math.random()
+
+        //Lets generate the first word
+        if(rand<=0.33){
+            first = "Crazy"
+        }
+
+        else if(rand>0.33 && rand<=0.66){
+            first = "Amazing";
+        }
+
+        else{
+            first = "Fire"
+        }
+
+        rand = Math.random()
+        //Lets generate the second word
+        if(rand<=0.33){
+            second = "Engine"
+        }
+
+        else if(rand>0.33 && rand<=0.66){
+            second = "Foods";
+        }
+
+        else{
+            second = "Garments"
+        }
+
+        rand = Math.random()
+        //Lets generate the third word
+        if(rand<=0.33){
+            third = "Bros"
+        }
+
+        else if(rand>0.33 && rand<=0.66){
+            third = "Limited";
+        }
+
+        else{
+            third = "Hub"
+        }
+
+        console.log(`${first} ${second} ${third}`);
+    </script>
+</body>
+</html>
