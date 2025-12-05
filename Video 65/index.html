@@ -25,6 +25,27 @@
         }
 
         console.log(`Factorial Using For Loops: ${a}`);
+        //here we have made the array by ourselves not by code 
+        //cwh way->
+
+        let x = 7;
+        function FactRed(number){
+            let arr = Array.from(Array(number+1).keys())
+            arr = arr.slice(1,)
+            let f = arr.reduce((a,b) => a*b)
+            return f
+        }
+        console.log(FactRed(x))
+
+        function FactFor(number){
+            let f = 1;
+            for (let i = 1; i <= number; i++) {
+                f *= i;
+            }
+            return f;
+        }
+        console.log(FactFor(x))
     </script>
+     
 </body>
 </html>
