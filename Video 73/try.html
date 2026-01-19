@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .card{
+            width: 80vw;
+            background-color: black;
+            margin: auto;
+            padding: 10px;
+            display: flex;
+            position: relative;
+        }
+
+        .card img{
+            border-radius: 10px;
+            margin: 15px;
+            height: auto;
+            width: 200px;
+        }
+
+        .duration{
+            background: black;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-size: 12px;
+            position: absolute;
+            bottom: 30px;
+            left: 180px;
+        }
+
+        .heading{
+            position: absolute;
+            top: 20px;
+            left: 500px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    Ex 13 -> we have to create a fucntion which changes the data of a card
+    -->
+    <div class="container">
+        <div class="card"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
